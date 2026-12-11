@@ -5,7 +5,7 @@
 ## Student Information
 
 - **Name:** Adrian Khent C. Dumpayan
-- **Section:** 12-Ceferino
+- **Section:** IDA4
 - **Theme:** Cybersecurity glossary and online safety awareness
 
 ## Page List
